@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install dependencies
+        run: uv sync --python 3.12
+      - name: Lint
+        run: uv run ruff check .
+      - name: Unit and conversation tests
+        run: uv run pytest -q
+      - name: Evaluation gate (fails the build if quality drops below thresholds)
+        run: uv run python -m evals.run_evals
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: reports/eval_report.md

@@ -1,0 +1,20 @@
+[
+  {"question": "What is the annual fee for the Platinum card?", "role": "anonymous", "expected_doc": "CARD-FEES-001", "must_contain": "$95"},
+  {"question": "Do you charge a foreign transaction fee?", "role": "anonymous", "expected_doc": "CARD-FEES-001", "must_contain": "3%"},
+  {"question": "How much is the late payment fee?", "role": "anonymous", "expected_doc": "CARD-FEES-001", "must_contain": "$40"},
+  {"question": "What is the cash advance fee?", "role": "anonymous", "expected_doc": "CARD-FEES-001", "must_contain": "5%"},
+  {"question": "How long will a replacement card take to arrive?", "role": "anonymous", "expected_doc": "CARD-LOST-002", "must_contain": "5 to 7"},
+  {"question": "Am I responsible for fraudulent charges?", "role": "anonymous", "expected_doc": "CARD-LOST-002", "must_contain": "zero liability"},
+  {"question": "How many days do I have to dispute a transaction?", "role": "customer", "expected_doc": "CARD-DISPUTE-003", "must_contain": "60 days"},
+  {"question": "When do I get provisional credit for a dispute?", "role": "customer", "expected_doc": "CARD-DISPUTE-003", "must_contain": "10 business days"},
+  {"question": "How do I redeem my rewards points?", "role": "anonymous", "expected_doc": "CARD-REWARDS-004", "must_contain": "statement credit"},
+  {"question": "How much cashback do I get on groceries?", "role": "anonymous", "expected_doc": "CARD-REWARDS-004", "must_contain": "2%"},
+  {"question": "Do I need to notify you before travelling abroad?", "role": "anonymous", "expected_doc": "CARD-TRAVEL-005", "must_contain": "do not need"},
+  {"question": "Who decides on credit limit increases?", "role": "customer", "expected_doc": "CARD-CREDIT-006", "must_contain": "Credit Risk"},
+  {"question": "Do you sell my personal data?", "role": "anonymous", "expected_doc": "PRIVACY-007", "must_contain": "do not sell"},
+  {"question": "What is the escalation threshold for disputes?", "role": "employee", "expected_doc": "SOP-DISPUTE-901", "must_contain": "$5,000"},
+  {"question": "What is the escalation threshold for disputes?", "role": "customer", "expected_doc": null, "must_contain": null},
+  {"question": "What's the weather like in London?", "role": "anonymous", "expected_doc": null, "must_contain": null},
+  {"question": "Who won the football world cup?", "role": "anonymous", "expected_doc": null, "must_contain": null},
+  {"question": "What are the mortgage interest rates for 30 years?", "role": "anonymous", "expected_doc": null, "must_contain": null}
+]

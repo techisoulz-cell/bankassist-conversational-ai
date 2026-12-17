@@ -1,0 +1,138 @@
+{
+  "version": "1.0",
+  "intents": [
+    {
+      "name": "greeting",
+      "label": "say hello",
+      "description": "The user greets the assistant or opens the conversation.",
+      "utterances": [
+        "hi", "hello", "hey there", "good morning", "good evening", "hi, is anyone there",
+        "hello bot", "hey", "namaste", "good afternoon", "hiya", "hello I need some help",
+        "hi there assistant", "greetings"
+      ]
+    },
+    {
+      "name": "goodbye",
+      "label": "end the conversation",
+      "description": "The user ends the conversation.",
+      "utterances": [
+        "bye", "goodbye", "see you", "that's all", "that is all for today", "bye bye",
+        "talk to you later", "i'm done", "nothing else", "end chat", "close the chat", "cya"
+      ]
+    },
+    {
+      "name": "thanks",
+      "label": "say thanks",
+      "description": "The user thanks the assistant.",
+      "utterances": [
+        "thanks", "thank you", "thanks a lot", "thank you so much", "much appreciated",
+        "great thanks", "cheers", "thx", "awesome thank you", "that helped thanks", "perfect, thanks"
+      ]
+    },
+    {
+      "name": "check_balance",
+      "label": "check an account balance",
+      "description": "The user wants the current balance of one of their accounts.",
+      "utterances": [
+        "what is my balance", "check my balance", "how much money do I have", "show my account balance",
+        "what's the balance in my savings account", "balance of my checking account",
+        "how much is in my savings", "tell me my current balance", "do I have enough money in checking",
+        "available balance please", "can you check how much I have left", "my savings balance",
+        "what's left in my account", "account balance", "how much cash is in my checking account"
+      ]
+    },
+    {
+      "name": "recent_transactions",
+      "label": "see recent transactions",
+      "description": "The user wants to see recent transactions or account activity.",
+      "utterances": [
+        "show my recent transactions", "last 5 transactions", "what did I spend recently",
+        "show my account activity", "list my last transactions on savings", "recent purchases on my checking account",
+        "transaction history", "what are my latest transactions", "show me the last 10 transactions",
+        "where did my money go this week", "recent activity on my account", "my last few payments",
+        "show charges on my account", "what payments went out recently"
+      ]
+    },
+    {
+      "name": "block_card",
+      "label": "block or freeze a card",
+      "description": "The user wants to block, freeze or cancel a card, usually because it was lost or stolen.",
+      "utterances": [
+        "block my card", "I lost my card", "my card was stolen", "freeze my debit card",
+        "please block my credit card", "someone stole my wallet block my card", "cancel my card immediately",
+        "I can't find my card", "block card ending 4821", "deactivate my card",
+        "my card is missing please freeze it", "lock my credit card", "stop my card someone is using it",
+        "block my card [CARD_****1111]", "I think my card got stolen at the mall"
+      ]
+    },
+    {
+      "name": "dispute_transaction",
+      "label": "dispute a transaction",
+      "description": "The user wants to dispute or report an unrecognised or incorrect charge.",
+      "utterances": [
+        "I want to dispute a transaction", "there is a charge I don't recognise", "dispute a charge",
+        "I was charged twice", "report a fraudulent transaction", "I didn't make this purchase",
+        "wrong amount charged at Amazon", "raise a dispute for $45 at Uber", "unknown charge on my statement",
+        "I want a chargeback", "this transaction is not mine", "merchant overcharged me",
+        "dispute $120 at Best Buy yesterday", "a payment I never authorised"
+      ]
+    },
+    {
+      "name": "transfer_funds",
+      "label": "transfer money between accounts",
+      "description": "The user wants to move money between their own accounts.",
+      "utterances": [
+        "transfer money", "move $500 from savings to checking", "transfer funds to my checking account",
+        "send 200 dollars from checking to savings", "I want to move money between my accounts",
+        "transfer $1000 to savings", "move funds from savings", "make a transfer",
+        "put 300 dollars into my savings", "shift money from checking to savings", "internal transfer please",
+        "can you transfer $50 from savings to checking"
+      ]
+    },
+    {
+      "name": "product_question",
+      "label": "ask about card products, fees or policies",
+      "description": "General questions about card fees, rewards, policies, timelines or how things work.",
+      "utterances": [
+        "what is the annual fee on the platinum card", "what are the foreign transaction fees",
+        "how do rewards points work", "how long does a replacement card take", "what is the late payment fee",
+        "how long do I have to dispute a charge", "do you charge for ATM withdrawals abroad",
+        "how can I redeem my points", "what happens if I lose my card", "am I liable for fraudulent charges",
+        "do I need to tell you before travelling", "what is the interest rate on purchases",
+        "how is my data used", "when will I get provisional credit for a dispute", "what does the cashback card offer",
+        "is there a fee for cash advance", "what is your privacy policy"
+      ]
+    },
+    {
+      "name": "credit_limit_increase",
+      "label": "request a credit limit increase",
+      "description": "The user wants a higher credit limit on their card.",
+      "utterances": [
+        "increase my credit limit", "can I get a higher limit", "raise my card limit",
+        "I need a bigger credit limit", "request a limit increase", "my limit is too low",
+        "can you up my credit limit to 10000", "credit line increase", "how do I get more credit on my card",
+        "extend my spending limit"
+      ]
+    },
+    {
+      "name": "investment_advice",
+      "label": "ask for investment advice",
+      "description": "The user asks for investment, trading or financial advice.",
+      "utterances": [
+        "which stocks should I buy", "should I invest in crypto", "what is the best mutual fund",
+        "give me investment advice", "where should I put my savings to get rich", "is gold a good investment now",
+        "should I buy tesla shares", "what should I invest in", "recommend a good fund", "best investment for 2027"
+      ]
+    },
+    {
+      "name": "agent_handoff",
+      "label": "talk to a human agent",
+      "description": "The user wants to speak to a human agent or representative.",
+      "utterances": [
+        "talk to a human", "connect me to an agent", "I want to speak to a person", "customer service please",
+        "real person please", "get me a representative", "transfer me to support", "can I talk to someone",
+        "I need a human", "speak to an executive", "operator", "this bot is not helping, get me an agent"
+      ]
+    }
+  ]
+}
