@@ -1,5 +1,8 @@
 # BankAssist: Hybrid NLU + GenAI Virtual Assistant for Card Servicing
 
+[![CI](https://github.com/techisoulz-cell/bankassist-conversational-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/techisoulz-cell/bankassist-conversational-ai/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.12-blue) ![Tests](https://img.shields.io/badge/tests-44%20passing-brightgreen)
+
 A conversational AI assistant for a (fictional) retail bank, **Northwind Bank**. It shows how to combine
 **classic NLP/NLU**, **deterministic dialog flows**, **retrieval-augmented generation (RAG)** and
 **LLM orchestration** in a way that holds up in a regulated environment: PII never reaches a model,
